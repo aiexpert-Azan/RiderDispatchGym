@@ -1,0 +1,1633 @@
+{
+  "version": 1,
+  "config": {
+    "n_riders": 3,
+    "n_orders": 10,
+    "shift_minutes": 180,
+    "grid_size": 20,
+    "delivery_tail_minutes": 180
+  },
+  "scenario": {
+    "seed": 2025,
+    "rider_starts": [
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "orders": [
+      {
+        "order_id": 0,
+        "arrival_time": 0,
+        "restaurant": [
+          9,
+          20
+        ],
+        "customer": [
+          20,
+          8
+        ],
+        "prep_minutes": 20,
+        "deadline_minutes": 107
+      },
+      {
+        "order_id": 1,
+        "arrival_time": 115,
+        "restaurant": [
+          17,
+          16
+        ],
+        "customer": [
+          20,
+          8
+        ],
+        "prep_minutes": 6,
+        "deadline_minutes": 79
+      },
+      {
+        "order_id": 2,
+        "arrival_time": 57,
+        "restaurant": [
+          10,
+          19
+        ],
+        "customer": [
+          20,
+          14
+        ],
+        "prep_minutes": 15,
+        "deadline_minutes": 66
+      },
+      {
+        "order_id": 3,
+        "arrival_time": 3,
+        "restaurant": [
+          8,
+          9
+        ],
+        "customer": [
+          4,
+          16
+        ],
+        "prep_minutes": 7,
+        "deadline_minutes": 81
+      },
+      {
+        "order_id": 4,
+        "arrival_time": 28,
+        "restaurant": [
+          7,
+          20
+        ],
+        "customer": [
+          14,
+          8
+        ],
+        "prep_minutes": 8,
+        "deadline_minutes": 49
+      },
+      {
+        "order_id": 5,
+        "arrival_time": 158,
+        "restaurant": [
+          10,
+          13
+        ],
+        "customer": [
+          6,
+          1
+        ],
+        "prep_minutes": 8,
+        "deadline_minutes": 55
+      },
+      {
+        "order_id": 6,
+        "arrival_time": 38,
+        "restaurant": [
+          3,
+          12
+        ],
+        "customer": [
+          2,
+          12
+        ],
+        "prep_minutes": 14,
+        "deadline_minutes": 112
+      },
+      {
+        "order_id": 7,
+        "arrival_time": 87,
+        "restaurant": [
+          2,
+          6
+        ],
+        "customer": [
+          10,
+          6
+        ],
+        "prep_minutes": 9,
+        "deadline_minutes": 64
+      },
+      {
+        "order_id": 8,
+        "arrival_time": 87,
+        "restaurant": [
+          18,
+          19
+        ],
+        "customer": [
+          14,
+          19
+        ],
+        "prep_minutes": 20,
+        "deadline_minutes": 102
+      },
+      {
+        "order_id": 9,
+        "arrival_time": 155,
+        "restaurant": [
+          16,
+          9
+        ],
+        "customer": [
+          5,
+          19
+        ],
+        "prep_minutes": 13,
+        "deadline_minutes": 53
+      }
+    ]
+  },
+  "events": [
+    {
+      "time": 0,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 1,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 2,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 3,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 4,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 5,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 6,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 7,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 8,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 9,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 10,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 11,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 12,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 13,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 14,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 15,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 16,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 17,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 18,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 19,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 20,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 21,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 22,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 23,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 24,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 25,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 26,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 27,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 28,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 29,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 30,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 31,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 32,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 33,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 34,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 35,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 36,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 37,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 38,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 39,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 40,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 41,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 42,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 43,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 44,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 45,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 46,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 47,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 48,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 49,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 50,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 51,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 52,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 53,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 54,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 55,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 56,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 57,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 58,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 59,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 60,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 61,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 62,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 63,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 64,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 65,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 66,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 67,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 68,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 69,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 70,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 71,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 72,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 73,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 74,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 75,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 76,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 77,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 78,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 79,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 80,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 81,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 82,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 83,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 84,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 85,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 86,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 87,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 88,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 89,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 90,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 91,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 92,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 93,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 94,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 95,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 96,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 97,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 98,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 99,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 100,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 101,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 102,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 103,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 104,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 105,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 106,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 107,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 108,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 109,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 110,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 111,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 112,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 113,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 114,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 115,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 116,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 117,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 118,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 119,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 120,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 121,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 122,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 123,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 124,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 125,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 126,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 127,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 128,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 129,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 130,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 131,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 132,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 133,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 134,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 135,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 136,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 137,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 138,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 139,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 140,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 141,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 142,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 143,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 144,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 145,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 146,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 147,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 148,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 149,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 150,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 151,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 152,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 153,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 154,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 155,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 156,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 157,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 158,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 159,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 160,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 161,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 162,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 163,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 164,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 165,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 166,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 167,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 168,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 169,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 170,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 171,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 172,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 173,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 174,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 175,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 176,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 177,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 178,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [],
+      "reward": 0.0
+    },
+    {
+      "time": 179,
+      "action": 30,
+      "invalid_reason": null,
+      "completions": [],
+      "unresolved_at_termination": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "reward": -100.0
+    }
+  ],
+  "metrics": {
+    "reward": -100.0,
+    "deliveries": 0,
+    "unresolved_orders": 10,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 0.0,
+    "late_minutes": 0,
+    "distance": 0,
+    "invalid_actions": 0
+  },
+  "complete": true
+}

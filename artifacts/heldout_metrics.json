@@ -1,0 +1,112 @@
+[
+  {
+    "seed": 100,
+    "reward": -100.0,
+    "deliveries": 0,
+    "unresolved_orders": 10,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 0.0,
+    "late_minutes": 0,
+    "distance": 0,
+    "invalid_actions": 0
+  },
+  {
+    "seed": 101,
+    "reward": -142.85,
+    "deliveries": 1,
+    "unresolved_orders": 9,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 39.0,
+    "late_minutes": 114,
+    "distance": 39,
+    "invalid_actions": 0
+  },
+  {
+    "seed": 102,
+    "reward": -100.0,
+    "deliveries": 0,
+    "unresolved_orders": 10,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 0.0,
+    "late_minutes": 0,
+    "distance": 0,
+    "invalid_actions": 0
+  },
+  {
+    "seed": 103,
+    "reward": -100.0,
+    "deliveries": 0,
+    "unresolved_orders": 10,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 0.0,
+    "late_minutes": 0,
+    "distance": 0,
+    "invalid_actions": 0
+  },
+  {
+    "seed": 104,
+    "reward": -100.0,
+    "deliveries": 0,
+    "unresolved_orders": 10,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 0.0,
+    "late_minutes": 0,
+    "distance": 0,
+    "invalid_actions": 0
+  },
+  {
+    "seed": 105,
+    "reward": -163.64999999999998,
+    "deliveries": 1,
+    "unresolved_orders": 9,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 41.0,
+    "late_minutes": 155,
+    "distance": 41,
+    "invalid_actions": 0
+  },
+  {
+    "seed": 106,
+    "reward": -146.4,
+    "deliveries": 1,
+    "unresolved_orders": 9,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 36.0,
+    "late_minutes": 74,
+    "distance": 36,
+    "invalid_actions": 12
+  },
+  {
+    "seed": 107,
+    "reward": -100.0,
+    "deliveries": 0,
+    "unresolved_orders": 10,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 0.0,
+    "late_minutes": 0,
+    "distance": 0,
+    "invalid_actions": 0
+  },
+  {
+    "seed": 108,
+    "reward": -100.0,
+    "deliveries": 0,
+    "unresolved_orders": 10,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 0.0,
+    "late_minutes": 0,
+    "distance": 0,
+    "invalid_actions": 0
+  },
+  {
+    "seed": 109,
+    "reward": -124.55000000000001,
+    "deliveries": 1,
+    "unresolved_orders": 9,
+    "on_time_percentage": 0.0,
+    "average_delivery_duration": 17.0,
+    "late_minutes": 84,
+    "distance": 17,
+    "invalid_actions": 0
+  }
+]
